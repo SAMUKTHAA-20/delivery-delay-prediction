@@ -1,0 +1,5 @@
+streamlit
+numpy
+tensorflow==2.15.0
+joblib
+scikit-learn
